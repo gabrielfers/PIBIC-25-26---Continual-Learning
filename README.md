@@ -16,6 +16,8 @@ O principal desafio do Aprendizado Contínuo é o **Esquecimento Catastrófico**
 src/
   config.py              # Hiperparâmetros e configuração do experimento ativo
   main.py                # Loop de treino principal (multi-seed, com checkpoint)
+  runner.py              # Execução programática (usado pelo notebook)
+  run_experiments.ipynb   # Notebook plug-and-play para rodar todos os experimentos
   models.py              # Arquiteturas: SimpleMLP (MNIST/FMNIST), SlimResNet18 (CIFAR)
   strategies.py          # Benchmarks e estratégias via Avalanche
   utils.py               # Checkpoint, logging e backup/merge de CSVs
@@ -49,11 +51,30 @@ pip install -r requirements.txt
 
 ## Uso
 
-O fluxo completo de um experimento segue três etapas: buscar os melhores hiperparâmetros, configurar o experimento final e treinar com todas as seeds.
+Existem duas formas de rodar os experimentos: o **notebook plug-and-play** (recomendado) ou a execução **manual via terminal**.
 
-### 1. Busca de hiperparâmetros
+---
 
-Antes de treinar, verifique se já existe um `best_params.json` para a combinação desejada:
+### Opção A: Notebook plug-and-play (recomendado)
+
+Abra `src/run_experiments.ipynb` e execute célula a célula. Cada célula roda uma combinação **dataset + estratégia** completa (5 seeds), usando automaticamente os melhores hiperparâmetros (`best_params.json`) encontrados na busca do MNIST.
+
+1. Execute a célula de **Setup**.
+2. Execute as células das combinações desejadas (ou todas com *Run All*).
+
+> - Seeds já concluídas são **puladas automaticamente**.
+> - Se a execução parar no meio, basta rodar a mesma célula novamente — o **checkpoint** retoma de onde parou.
+> - GPU é detectada automaticamente quando disponível.
+
+---
+
+### Opção B: Execução manual via terminal
+
+Para quem preferir controle total, o fluxo manual segue três etapas:
+
+#### 1. Busca de hiperparâmetros
+
+Verifique se já existe um `best_params.json` para a combinação desejada:
 
 ```bash
 cat src/results/mnist/hyperparam_search/ewc/best_params.json
@@ -73,21 +94,9 @@ A busca testa combinações aleatórias com 1 seed e salva os resultados em
 `results/{dataset}/hyperparam_search/{strategy}/`. Ao final, o arquivo
 `best_params.json` contém a melhor combinação encontrada.
 
-### 2. Configurar o experimento
+#### 2. Configurar o experimento
 
-Consulte o `best_params.json` gerado e copie os valores para `src/config.py`.
-Por exemplo, se a busca para EWC no MNIST retornou:
-
-```json
-"best_params": {
-    "batch_size": 64,
-    "epochs": 20,
-    "ewc_lambda": 400.0,
-    "lr": 0.005
-}
-```
-
-Atualize `config.py` com:
+Edite `src/config.py` com os valores do `best_params.json`. Por exemplo:
 
 ```python
 DATASET = 'mnist'
@@ -99,9 +108,7 @@ LR = 0.005
 EWC_LAMBDA = 400.0
 ```
 
-### 3. Treinar
-
-Com os hiperparâmetros configurados, execute o treino completo:
+#### 3. Treinar
 
 ```bash
 cd src
