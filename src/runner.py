@@ -134,8 +134,6 @@ def run_experiment(dataset: str, strategy: str, seeds: list = None):
     if seeds is None:
         seeds = config.SEEDS
 
-    torch.set_num_threads(8)
-
     best = load_best_params(dataset, strategy)
     _apply_config(dataset, strategy, best)
     params = _build_params(dataset, strategy, best)
