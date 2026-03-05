@@ -70,7 +70,6 @@ def run_seed(seed, params):
 
 
 def main():
-    torch.set_num_threads(8)
     print(f"--- INICIANDO: {config.DATASET.upper()} + {config.STRATEGY.upper()} ---")
 
     params = build_params()
