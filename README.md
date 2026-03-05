@@ -2,6 +2,14 @@
 
 Experimentos de **Aprendizado Contínuo** (Continual Learning) comparando estratégias clássicas em benchmarks de classificação de imagens.
 
+## Contexto
+
+O principal desafio do Aprendizado Contínuo é o **Esquecimento Catastrófico** (*Catastrophic Forgetting*): ao aprender novas tarefas sequencialmente, redes neurais tendem a sobrescrever os pesos que eram importantes para tarefas anteriores, degradando drasticamente o desempenho já adquirido. Diversas estratégias foram propostas para mitigar esse fenômeno — desde regularização de pesos até replay de exemplos antigos — mas o grau e o padrão de esquecimento variam conforme a estratégia, o dataset e a ordem das tarefas.
+
+### Pergunta de Pesquisa
+
+> Como o esquecimento se manifesta ao longo do treinamento contínuo e quais classes e tarefas são mais afetadas em diferentes estratégias de Continual Learning?
+
 ## Estrutura do Projeto
 
 ```
