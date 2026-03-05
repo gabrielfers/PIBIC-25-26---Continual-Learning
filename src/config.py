@@ -18,7 +18,7 @@ DER_ALPHA = 0.5
 DER_BETA = 0.5
 
 # Tamanho do buffer de memória por dataset 
-BUFFER_SIZES = {'mnist': 2000, 'fmnist': 200, 'cifar10': 1000, 'cifar100': 500}
+BUFFER_SIZES = {'mnist': 500, 'fmnist': 500, 'cifar10': 500, 'cifar100': 500}
 
 # Hardware
 DEVICE = 'cpu'
