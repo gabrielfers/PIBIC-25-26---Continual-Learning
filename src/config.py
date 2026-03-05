@@ -21,5 +21,6 @@ DER_BETA = 0.5
 BUFFER_SIZES = {'mnist': 500, 'fmnist': 500, 'cifar10': 500, 'cifar100': 500}
 
 # Hardware
-DEVICE = 'cpu'
+import torch
+DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 NUM_WORKERS = 2
