@@ -49,33 +49,20 @@ pip install -r requirements.txt
 
 ## Uso
 
-### 1. Configurar o experimento
+O fluxo completo de um experimento segue três etapas: buscar os melhores hiperparâmetros, configurar o experimento final e treinar com todas as seeds.
 
-Edite `src/config.py` para definir dataset, estratégia, seeds e hiperparâmetros:
+### 1. Busca de hiperparâmetros
 
-```python
-DATASET = 'mnist'
-STRATEGY = 'ewc'
-SEEDS = [0, 42, 1337, 2024, 999]
-EPOCHS = 20
-```
-
-### 2. Treinar
+Antes de treinar, verifique se já existe um `best_params.json` para a combinação desejada:
 
 ```bash
-cd src
-python main.py
+cat src/results/mnist/hyperparam_search/ewc/best_params.json
 ```
 
-O treino executa todas as seeds sequencialmente. Cada seed gera:
-- `model_task_N.pth` -- pesos do modelo após cada tarefa
-- `eval_results.csv` -- acurácia e forgetting por tarefa
-- `training_results.csv` -- loss e acurácia por época
-- `log.txt` -- log textual completo
+Os resultados da busca já estão versionados no repositório para todas as estratégias do MNIST.
+Se o arquivo já existir, **pule para o passo 2**.
 
-O sistema de **checkpoint** permite retomar execuções interrompidas sem perda de dados.
-
-### 3. Busca de hiperparâmetros
+Caso contrário, execute a busca:
 
 ```bash
 cd src
@@ -86,7 +73,7 @@ A busca testa combinações aleatórias com 1 seed e salva os resultados em
 `results/{dataset}/hyperparam_search/{strategy}/`. Ao final, o arquivo
 `best_params.json` contém a melhor combinação encontrada.
 
-### 4. Aplicar os melhores hiperparâmetros
+### 2. Configurar o experimento
 
 Consulte o `best_params.json` gerado e copie os valores para `src/config.py`.
 Por exemplo, se a busca para EWC no MNIST retornou:
@@ -105,17 +92,29 @@ Atualize `config.py` com:
 ```python
 DATASET = 'mnist'
 STRATEGY = 'ewc'
+SEEDS = [0, 42, 1337, 2024, 999]
 EPOCHS = 20
 BATCH_SIZE = 64
 LR = 0.005
 EWC_LAMBDA = 400.0
 ```
 
-Depois execute o treino completo com todas as seeds:
+### 3. Treinar
+
+Com os hiperparâmetros configurados, execute o treino completo:
 
 ```bash
+cd src
 python main.py
 ```
+
+O treino executa todas as seeds sequencialmente. Cada seed gera:
+- `model_task_N.pth` -- pesos do modelo após cada tarefa
+- `eval_results.csv` -- acurácia e forgetting por tarefa
+- `training_results.csv` -- loss e acurácia por época
+- `log.txt` -- log textual completo
+
+O sistema de **checkpoint** permite retomar execuções interrompidas sem perda de dados.
 
 ## Resultados
 
