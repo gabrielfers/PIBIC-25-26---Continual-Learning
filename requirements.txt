@@ -1,0 +1,4 @@
+torch
+torchvision
+avalanche-lib
+numpy

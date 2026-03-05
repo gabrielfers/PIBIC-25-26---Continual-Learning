@@ -1,0 +1,16 @@
+{
+  "strategy": "naive",
+  "dataset": "mnist",
+  "search_seed": 42,
+  "n_trials": 24,
+  "best_trial": 9,
+  "best_avg_accuracy": 0.2028,
+  "best_avg_forgetting": 0.9970114611004111,
+  "best_avg_bwt": -0.9970114611004111,
+  "best_params": {
+    "batch_size": 32,
+    "epochs": 20,
+    "lr": 0.001
+  },
+  "timestamp": "2026-02-28T14:54:42.763885"
+}

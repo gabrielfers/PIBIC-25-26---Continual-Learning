@@ -1,0 +1,465 @@
+-- >> Start of training phase << --
+-- Starting training on experience 0 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5799
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8169
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0864
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9743
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0598
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9827
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0486
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9862
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0423
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9877
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0406
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9878
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0346
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9900
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0315
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9909
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0283
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9907
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0258
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9924
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0237
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9927
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0230
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9929
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0207
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9934
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0191
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9946
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0166
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9944
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0154
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9952
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0150
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9958
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0150
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9952
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0132
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9963
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.0131
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9957
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0154
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9936
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 9.7016
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0000
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 11.5974
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 9.7511
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 10.3550
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Loss_Stream/eval_phase/test_stream/Task000 = 8.4074
+	StreamBWT/eval_phase/test_stream = 0.0000
+	StreamForgetting/eval_phase/test_stream = 0.0000
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.1860
+-- >> Start of training phase << --
+-- Starting training on experience 1 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.7488
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.8493
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5613
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9729
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4647
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9780
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4068
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9813
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3725
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9829
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3338
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9845
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3094
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9857
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2836
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9868
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2692
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9879
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2480
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9897
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2278
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9910
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2146
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9910
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2024
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9925
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1923
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9933
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1859
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9932
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1721
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9943
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1707
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9942
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1611
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9950
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1538
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9955
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.1512
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9956
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp000 = -0.0053
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.0053
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0451
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9882
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0619
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9838
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 8.8801
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.0000
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 8.8992
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 8.8876
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Loss_Stream/eval_phase/test_stream/Task000 = 5.3859
+	StreamBWT/eval_phase/test_stream = -0.0053
+	StreamForgetting/eval_phase/test_stream = 0.0053
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.3909
+-- >> Start of training phase << --
+-- Starting training on experience 2 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.6426
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.7288
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.8897
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9455
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7151
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9579
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6263
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9645
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5725
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9686
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5232
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9726
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4899
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9751
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4558
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9777
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4295
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9799
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4140
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9802
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3932
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9817
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3804
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9829
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3546
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9850
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3451
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9851
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3306
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9863
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3168
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9874
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3122
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9880
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3012
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9876
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2934
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9885
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.2832
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9896
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp000 = -0.0112
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.0112
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0715
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9824
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp001 = -0.0067
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.0067
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0987
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9771
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.1003
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9763
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 9.7884
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0000
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 9.5969
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Loss_Stream/eval_phase/test_stream/Task000 = 3.9812
+	StreamBWT/eval_phase/test_stream = -0.0090
+	StreamForgetting/eval_phase/test_stream = 0.0090
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.5820
+-- >> Start of training phase << --
+-- Starting training on experience 3 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 3.1226
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.7239
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.0759
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9375
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.8490
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9535
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7313
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9616
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6747
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9657
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6052
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9714
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5659
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9742
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5446
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9765
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5062
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9783
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4842
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9805
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4690
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9816
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4377
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9832
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4301
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9848
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4161
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9855
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3982
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9868
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3968
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9868
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3758
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9889
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3656
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9887
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3546
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9893
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.3468
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9901
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp000 = -0.0101
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.0101
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.0581
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9834
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp001 = -0.0100
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.0100
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.1180
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9737
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp002 = -0.0424
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.0424
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.2534
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9339
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 0.0784
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9816
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 7.8750
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0000
+-- >> End of eval phase << --
+	Loss_Stream/eval_phase/test_stream/Task000 = 1.7065
+	StreamBWT/eval_phase/test_stream = -0.0208
+	StreamForgetting/eval_phase/test_stream = 0.0208
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.7708
+-- >> Start of training phase << --
+-- Starting training on experience 4 (Task 0) from train stream --
+Epoch 0 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 2.8850
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.7076
+Epoch 1 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 1.0131
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9451
+Epoch 2 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.8278
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9570
+Epoch 3 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.7472
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9646
+Epoch 4 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6828
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9694
+Epoch 5 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6444
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9717
+Epoch 6 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.6150
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9735
+Epoch 7 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5786
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9771
+Epoch 8 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5586
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9776
+Epoch 9 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5291
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9806
+Epoch 10 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.5140
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9805
+Epoch 11 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4971
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9819
+Epoch 12 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4905
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9833
+Epoch 13 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4743
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9836
+Epoch 14 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4597
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9834
+Epoch 15 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4504
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9848
+Epoch 16 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4390
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9856
+Epoch 17 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4302
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9869
+Epoch 18 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4177
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9869
+Epoch 19 ended.
+	Loss_Epoch/train_phase/train_stream/Task000 = 0.4069
+	Top1_Acc_Epoch/train_phase/train_stream/Task000 = 0.9881
+-- >> End of training phase << --
+-- >> Start of eval phase << --
+-- Starting eval on experience 0 (Task 0) from test stream --
+> Eval on experience 0 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp000 = -0.0278
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp000 = 0.0278
+	Loss_Exp/eval_phase/test_stream/Task000/Exp000 = 0.1306
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp000 = 0.9658
+-- Starting eval on experience 1 (Task 0) from test stream --
+> Eval on experience 1 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp001 = -0.0057
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp001 = 0.0057
+	Loss_Exp/eval_phase/test_stream/Task000/Exp001 = 0.0971
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp001 = 0.9780
+-- Starting eval on experience 2 (Task 0) from test stream --
+> Eval on experience 2 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp002 = -0.0570
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp002 = 0.0570
+	Loss_Exp/eval_phase/test_stream/Task000/Exp002 = 0.3124
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp002 = 0.9193
+-- Starting eval on experience 3 (Task 0) from test stream --
+> Eval on experience 3 (Task 0) from test stream ended.
+	ExperienceBWT/eval_phase/test_stream/Task000/Exp003 = -0.0293
+	ExperienceForgetting/eval_phase/test_stream/Task000/Exp003 = 0.0293
+	Loss_Exp/eval_phase/test_stream/Task000/Exp003 = 0.2032
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp003 = 0.9523
+-- Starting eval on experience 4 (Task 0) from test stream --
+> Eval on experience 4 (Task 0) from test stream ended.
+	Loss_Exp/eval_phase/test_stream/Task000/Exp004 = 0.0863
+	Top1_Acc_Exp/eval_phase/test_stream/Task000/Exp004 = 0.9760
+-- >> End of eval phase << --
+	Loss_Stream/eval_phase/test_stream/Task000 = 0.1652
+	StreamBWT/eval_phase/test_stream = -0.0299
+	StreamForgetting/eval_phase/test_stream = 0.0299
+	Top1_Acc_Stream/eval_phase/test_stream/Task000 = 0.9585

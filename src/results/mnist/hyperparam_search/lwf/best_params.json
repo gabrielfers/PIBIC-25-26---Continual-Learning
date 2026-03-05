@@ -1,0 +1,18 @@
+{
+  "strategy": "lwf",
+  "dataset": "mnist",
+  "search_seed": 42,
+  "n_trials": 80,
+  "best_trial": 4,
+  "best_avg_accuracy": 0.203,
+  "best_avg_forgetting": 0.9973962481871255,
+  "best_avg_bwt": -0.9973962481871255,
+  "best_params": {
+    "alpha": 1.0,
+    "batch_size": 32,
+    "epochs": 20,
+    "lr": 0.01,
+    "temperature": 1.0
+  },
+  "timestamp": "2026-03-01T11:26:07.562960"
+}
