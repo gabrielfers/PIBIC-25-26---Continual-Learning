@@ -1,0 +1,18 @@
+{
+  "strategy": "ewc",
+  "dataset": "cifar100",
+  "search_seed": 42,
+  "n_trials": 1,
+  "best_trial": 1,
+  "best_avg_accuracy": null,
+  "best_avg_forgetting": null,
+  "best_avg_bwt": null,
+  "best_params": {
+    "batch_size": 64,
+    "epochs": 20,
+    "ewc_lambda": 100.0,
+    "lr": 0.01
+  },
+  "timestamp": "2026-04-25T00:00:00",
+  "note": "lambda reduzido de 1000 para 100 para evitar colapso numerico no ResNet"
+}

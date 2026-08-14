@@ -9,6 +9,7 @@ Uso típico (dentro do notebook):
 import os
 import json
 import torch
+from pathlib import Path
 
 import config
 from models import get_model
@@ -18,6 +19,9 @@ from utils import (
     load_checkpoint, remove_checkpoint, seed_is_complete,
     backup_csvs, merge_csvs, NUM_EXPERIENCES,
 )
+
+# Resultados ficam na raiz do projeto, independentemente do cwd
+RESULTS_ROOT = Path(__file__).resolve().parent.parent / 'results'
 
 # Mapeia nomes dos hiperparâmetros específicos de cada estratégia
 _STRATEGY_PARAM_KEYS = {
@@ -32,24 +36,28 @@ _STRATEGY_PARAM_KEYS = {
 def load_best_params(dataset: str, strategy: str) -> dict:
     """
     Carrega best_params.json da busca de hiperparâmetros.
-    Usa os parâmetros do MNIST como referência para todos os datasets,
-    já que a busca foi feita apenas no MNIST.
+    Prefere params dataset-específicos se disponíveis; caso contrário usa MNIST.
     """
-    # Sempre carrega do MNIST (referência única da busca de hiperparâmetros)
-    path = os.path.join('results', 'mnist', 'hyperparam_search', strategy, 'best_params.json')
-    if not os.path.exists(path):
+    dataset_path = RESULTS_ROOT / dataset / 'hyperparam_search' / strategy / 'best_params.json'
+    mnist_path   = RESULTS_ROOT / 'mnist' / 'hyperparam_search' / strategy / 'best_params.json'
+
+    if os.path.exists(dataset_path):
+        path = dataset_path
+        print(f"  [info] Usando best_params específico de {dataset.upper()}")
+    elif os.path.exists(mnist_path):
+        path = mnist_path
+        if dataset != 'mnist':
+            print(f"  [info] Usando best_params do MNIST para {dataset.upper()}")
+    else:
         raise FileNotFoundError(
-            f"Arquivo não encontrado: {path}\n"
+            f"Arquivo não encontrado: {mnist_path}\n"
             f"Execute a busca de hiperparâmetros no MNIST antes:\n"
             f"  python hyperparam_search.py --dataset mnist --strategy {strategy}"
         )
+
     with open(path) as f:
         data = json.load(f)
-
-    params = data['best_params']
-    if dataset != 'mnist':
-        print(f"  [info] Usando best_params do MNIST para {dataset.upper()}")
-    return params
+    return data['best_params']
 
 
 def _apply_config(dataset: str, strategy: str, params: dict):
@@ -84,7 +92,7 @@ def _build_params(dataset: str, strategy: str, best: dict) -> dict:
 
 def _run_seed(dataset, strategy, seed, params):
     """Treina uma seed completa com checkpoint de retomada."""
-    log_dir = f'./results/{dataset}/{strategy}/seed_{seed}'
+    log_dir = str(RESULTS_ROOT / dataset / strategy / f'seed_{seed}')
 
     if seed_is_complete(log_dir):
         print(f"  [skip] Seed {seed} já concluída.")

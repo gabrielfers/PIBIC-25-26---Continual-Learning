@@ -11,6 +11,7 @@ import random
 import argparse
 import itertools
 from datetime import datetime
+from pathlib import Path
 
 import torch
 from avalanche.logging import CSVLogger
@@ -19,6 +20,9 @@ from avalanche.evaluation.metrics import accuracy_metrics, forgetting_metrics, b
 
 from models import get_model
 from strategies import get_benchmark, get_strategy
+
+# Resultados ficam na raiz do projeto, independentemente do cwd
+RESULTS_ROOT = Path(__file__).resolve().parent.parent / 'results'
 
 # Faixas de busca por estratégia (valores frequentes na literatura de CL)
 SEARCH_SPACES = {
@@ -140,7 +144,7 @@ def run_search(dataset, strategy_name, n_trials):
     param_combos = sample_params(strategy_name, n_trials)
     param_keys = sorted(SEARCH_SPACES[strategy_name].keys())
 
-    search_dir = f'./results/{dataset}/hyperparam_search/{strategy_name}'
+    search_dir = str(RESULTS_ROOT / dataset / 'hyperparam_search' / strategy_name)
     os.makedirs(search_dir, exist_ok=True)
 
     fieldnames = ['trial', 'avg_accuracy', 'avg_forgetting', 'avg_bwt', 'time_seconds'] + param_keys

@@ -1,0 +1,5 @@
+dataset,best_A_strategy,best_A_value,best_F_strategy,best_F_value,best_BWT_strategy,best_BWT_value
+cifar10,der,0.7323600000000001,der,0.16554,der,-0.2069249999999999
+cifar100,replay,0.34808,ewc,0.22,ewc,-0.2444444444444444
+fmnist,der,0.84812,der,0.0921,der,-0.115125
+mnist,der,0.958816,der,0.02502,der,-0.031275

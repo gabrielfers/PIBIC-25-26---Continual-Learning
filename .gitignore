@@ -1,11 +1,44 @@
-# caches Python 
+# caches Python
 __pycache__/
 *.py[cod]
 
 # Ambiente virtual
-.venv/
+venv
 
-#pdfs
+# pdfs
 *.pdf
 
+# Pesos de modelo (regeneráveis pelo treino)
+*.pth
 
+# Artefatos binários/derivados das análises (regeneráveis pelos scripts)
+*.npz
+*.npy
+results/analysis_data/embeddings/
+results/analysis_data/classes/
+results/analysis_data/confusion/
+results/analysis_data/figures/
+results/analysis_data/tsne/
+
+# Logs de treino
+log.txt
+
+# Datasets baixados localmente
+data/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Arquivos temporários de backup/merge de CSVs
+*.bak
+
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de lock do LibreOffice
+.~lock*

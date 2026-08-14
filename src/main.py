@@ -1,5 +1,6 @@
 import os
 import torch
+from pathlib import Path
 
 import config
 from models import get_model
@@ -9,6 +10,9 @@ from utils import (
     load_checkpoint, remove_checkpoint, seed_is_complete,
     backup_csvs, merge_csvs,
 )
+
+# Resultados ficam na raiz do projeto, independentemente do cwd
+RESULTS_ROOT = Path(__file__).resolve().parent.parent / 'results'
 
 
 # Hiperparâmetros específicos de cada estratégia (além dos gerais em config.py)
@@ -30,7 +34,7 @@ def build_params():
 # --- Treino ---
 
 def run_seed(seed, params):
-    log_dir = f'./results/{config.DATASET}/{config.STRATEGY}/seed_{seed}'
+    log_dir = str(RESULTS_ROOT / config.DATASET / config.STRATEGY / f'seed_{seed}')
 
     if seed_is_complete(log_dir):
         print(f"  [skip] Seed {seed} já concluída.")

@@ -5,12 +5,12 @@ STRATEGY = 'der'  # opções: 'naive', 'ewc', 'lwf', 'der', 'replay'.
 # Protocolo de reprodutibilidade
 SEEDS = [0, 42, 1337, 2024, 999]
 
-# Hiperparâmetros gerais de treino (utlizar best_params para cada estratégia/dataset)
+# Hiperparâmetros gerais de treino (utilizar best_params para cada estratégia/dataset)
 EPOCHS = 20
 BATCH_SIZE = 64
 LR = 0.001
 
-# Hiperparâmetros específicos por estratégia (utlizar best_params para cada estratégia/dataset)
+# Hiperparâmetros específicos por estratégia (utilizar best_params para cada estratégia/dataset)
 EWC_LAMBDA = 1000.0
 LWF_ALPHA = 1.0
 LWF_TEMP = 1.0
